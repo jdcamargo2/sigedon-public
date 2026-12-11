@@ -25,18 +25,18 @@ donaciones monetarias y su ejecución en proyectos.
 
 ## Demo scope
 
-| Capability | Status |
-| --- | --- |
-| Core operations | Active |
-| PostgreSQL | Active (recommended) |
-| Public portal | Active |
-| Demo seed | Active |
-| KoboToolbox | Disconnected demo |
-| Filesystem private storage | Active local |
-| Cloudflare R2 | Supported / not provisioned |
-| Render deployment | Tooling included / not provisioned |
-| Backup automation | Tooling included / scheduler not provisioned |
-| GitHub Actions | Workflow defined / remote checkpoint not verified |
+| Capability                 | Status                                            |
+| -------------------------- | ------------------------------------------------- |
+| Core operations            | Active                                            |
+| PostgreSQL                 | Active (recommended)                              |
+| Public portal              | Active                                            |
+| Demo seed                  | Active                                            |
+| KoboToolbox                | Disconnected demo                                 |
+| Filesystem private storage | Active local                                      |
+| Cloudflare R2              | Supported / not provisioned                       |
+| Render deployment          | Tooling included / not provisioned                |
+| Backup automation          | Tooling included / scheduler not provisioned      |
+| GitHub Actions             | Workflow defined / remote checkpoint not verified |
 
 ## Core flow
 
@@ -105,12 +105,12 @@ ligera de desarrollo; no es este Quick Start y no valida locking/triggers.
 
 ## Demo accounts
 
-| Username | Role |
-| --- | --- |
-| `admin_demo` | Administrador SIGEDON |
-| `operador_demo` | Operador de campo |
-| `auditor_demo` | Auditor externo |
-| `comite_demo` | Comité de proyectos |
+| Username        | Role                  |
+| --------------- | --------------------- |
+| `admin_demo`    | Administrador SIGEDON |
+| `operador_demo` | Operador de campo     |
+| `auditor_demo`  | Auditor externo       |
+| `comite_demo`   | Comité de proyectos   |
 
 Password: el definido con `SIGEDON_DEMO_PASSWORD` o `--password`.
 El comando nunca lo imprime. Recorrido por roles:
@@ -141,16 +141,29 @@ Fuente: [TESTING.md](docs/TESTING.md).
 
 ## Documentation
 
-* [Arquitectura](docs/ARCHITECTURE.md)
-* [Modelo de dominio](docs/DOMAIN_MODEL.md)
-* [Flujos](docs/FLOWS.md)
-* [Roles y permisos](docs/ROLES_AND_PERMISSIONS.md)
-* [Seguridad](docs/SECURITY.md)
-* [Portal público](docs/PUBLIC_PORTAL.md)
-* [KoboToolbox](docs/KOBO.md)
-* [Operación](docs/OPERATIONS.md)
-* [Pruebas](docs/TESTING.md)
-* [Despliegue](docs/DEPLOYMENT.md)
-* [Demo local E2E](docs/runbooks/LOCAL_DEMO_E2E.md)
-* [Alcance y límites](docs/MVP_SCOPE.md)
-* [Decisiones técnicas](docs/DECISIONS.md)
+- [Arquitectura](docs/ARCHITECTURE.md)
+- [Modelo de dominio](docs/DOMAIN_MODEL.md)
+- [Flujos](docs/FLOWS.md)
+- [Roles y permisos](docs/ROLES_AND_PERMISSIONS.md)
+- [Seguridad](docs/SECURITY.md)
+- [Portal público](docs/PUBLIC_PORTAL.md)
+- [KoboToolbox](docs/KOBO.md)
+- [Operación](docs/OPERATIONS.md)
+- [Pruebas](docs/TESTING.md)
+- [Despliegue](docs/DEPLOYMENT.md)
+- [Demo local E2E](docs/runbooks/LOCAL_DEMO_E2E.md)
+- [Alcance y límites](docs/MVP_SCOPE.md)
+- [Decisiones técnicas](docs/DECISIONS.md)
+
+---
+
+### Validación en Linux — Diciembre 11, 2026
+
+La demo pública fue exitosamente instalada y testeada desde un repositorio fresco y nuevo en CachyOS (Linux), usando Python 3.12 y PostgreSQL 15 sobre Docker.
+
+- Tests ejecutados: 2,384
+- Fallos: 0
+- Errores: 0
+- Tiempo de ejecución: 1,310.584 seconds
+
+El portal de transparencia, el dashboard financiera interno, y la interfaz de administración de Django también fueron verificadas manualmente.
